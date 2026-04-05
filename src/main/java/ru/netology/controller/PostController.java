@@ -9,10 +9,15 @@ import javax.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.io.Reader;
 
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+
+@Controller
 public class PostController {
     private final PostService service;
     private final Gson gson;
 
+    @Autowired
     public PostController(PostService service) {
         this.service = service;
         this.gson = new Gson();
