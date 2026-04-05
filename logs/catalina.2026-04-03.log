@@ -1,0 +1,73 @@
+03-Apr-2026 16:28:15.328 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Имя версии сервера:    Apache Tomcat/9.0.117
+03-Apr-2026 16:28:15.333 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Сервер собран:         Mar 30 2026 18:21:16 UTC
+03-Apr-2026 16:28:15.333 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Номер версии сервера:  9.0.117.0
+03-Apr-2026 16:28:15.334 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+03-Apr-2026 16:28:15.334 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Версия ОС:             10.0
+03-Apr-2026 16:28:15.334 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Архитектура:           amd64
+03-Apr-2026 16:28:15.334 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\msigi\.jdks\ms-21.0.10
+03-Apr-2026 16:28:15.334 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Версия JVM:            21.0.10+7-LTS
+03-Apr-2026 16:28:15.334 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Производитель JVM:     Microsoft
+03-Apr-2026 16:28:15.335 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\msigi\IdeaProjects\Servlets
+03-Apr-2026 16:28:15.335 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\msigi\Apache TomCat\apache-tomcat-9.0.117\apache-tomcat-9.0.117
+03-Apr-2026 16:28:15.348 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+03-Apr-2026 16:28:15.348 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\msigi\Apache TomCat\apache-tomcat-9.0.117\apache-tomcat-9.0.117
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\msigi\IdeaProjects\Servlets
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\msigi\IdeaProjects\Servlets\temp
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\msigi\IdeaProjects\Servlets\conf\logging.properties
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\GIGA IDE\GIGA IDE Community Edition 2024.3\lib\idea_rt.jar=53880:C:\Program Files\GIGA IDE\GIGA IDE Community Edition 2024.3\bin
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+03-Apr-2026 16:28:15.349 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+03-Apr-2026 16:28:15.359 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\msigi\.jdks\ms-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\msigi\AppData\Local\Microsoft\WindowsApps;C:\Users\msigi\AppData\Local\Programs\Microsoft VS Code\bin;.]
+03-Apr-2026 16:28:15.920 INFO [main] org.apache.coyote.AbstractProtocol.init Инициализация ProtocolHandler ["http-nio-8080"]
+03-Apr-2026 16:28:15.946 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1348] milliseconds
+03-Apr-2026 16:28:16.029 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+03-Apr-2026 16:28:16.031 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.117]
+03-Apr-2026 16:28:16.051 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\msigi\IdeaProjects\Servlets\conf\Catalina\localhost\ROOT.xml]
+03-Apr-2026 16:28:16.515 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\msigi\IdeaProjects\Servlets\conf\Catalina\localhost\ROOT.xml] has finished in [459] ms
+03-Apr-2026 16:28:16.520 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+03-Apr-2026 16:28:16.558 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [610] milliseconds
+03-Apr-2026 16:29:14.815 INFO [Thread-1] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+03-Apr-2026 16:29:14.829 INFO [Thread-1] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+03-Apr-2026 16:29:14.852 INFO [Thread-1] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+03-Apr-2026 16:29:14.865 INFO [Thread-1] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+03-Apr-2026 17:25:13.760 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Имя версии сервера:    Apache Tomcat/9.0.117
+03-Apr-2026 17:25:13.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Сервер собран:         Mar 30 2026 18:21:16 UTC
+03-Apr-2026 17:25:13.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Номер версии сервера:  9.0.117.0
+03-Apr-2026 17:25:13.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+03-Apr-2026 17:25:13.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Версия ОС:             10.0
+03-Apr-2026 17:25:13.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Архитектура:           amd64
+03-Apr-2026 17:25:13.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Users\msigi\.jdks\ms-21.0.10
+03-Apr-2026 17:25:13.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Версия JVM:            21.0.10+7-LTS
+03-Apr-2026 17:25:13.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Производитель JVM:     Microsoft
+03-Apr-2026 17:25:13.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\msigi\IdeaProjects\Servlets
+03-Apr-2026 17:25:13.770 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\msigi\Apache TomCat\apache-tomcat-9.0.117\apache-tomcat-9.0.117
+03-Apr-2026 17:25:13.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+03-Apr-2026 17:25:13.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+03-Apr-2026 17:25:13.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+03-Apr-2026 17:25:13.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+03-Apr-2026 17:25:13.791 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+03-Apr-2026 17:25:13.792 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\msigi\Apache TomCat\apache-tomcat-9.0.117\apache-tomcat-9.0.117
+03-Apr-2026 17:25:13.792 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\msigi\IdeaProjects\Servlets
+03-Apr-2026 17:25:13.792 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\msigi\IdeaProjects\Servlets\temp
+03-Apr-2026 17:25:13.792 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\msigi\IdeaProjects\Servlets\conf\logging.properties
+03-Apr-2026 17:25:13.792 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+03-Apr-2026 17:25:13.792 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -javaagent:C:\Program Files\GIGA IDE\GIGA IDE Community Edition 2024.3\lib\idea_rt.jar=53851:C:\Program Files\GIGA IDE\GIGA IDE Community Edition 2024.3\bin
+03-Apr-2026 17:25:13.792 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dfile.encoding=UTF-8
+03-Apr-2026 17:25:13.792 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stdout.encoding=UTF-8
+03-Apr-2026 17:25:13.792 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.stderr.encoding=UTF-8
+03-Apr-2026 17:25:13.801 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Users\msigi\.jdks\ms-21.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\msigi\AppData\Local\Microsoft\WindowsApps;C:\Users\msigi\AppData\Local\Programs\Microsoft VS Code\bin;.]
+03-Apr-2026 17:25:14.380 INFO [main] org.apache.coyote.AbstractProtocol.init Инициализация ProtocolHandler ["http-nio-8080"]
+03-Apr-2026 17:25:14.415 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1068] milliseconds
+03-Apr-2026 17:25:14.511 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+03-Apr-2026 17:25:14.511 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.117]
+03-Apr-2026 17:25:14.534 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deploying deployment descriptor [C:\Users\msigi\IdeaProjects\Servlets\conf\Catalina\localhost\ROOT.xml]
+03-Apr-2026 17:25:15.383 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+03-Apr-2026 17:25:15.506 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [C:\Users\msigi\IdeaProjects\Servlets\conf\Catalina\localhost\ROOT.xml] has finished in [967] ms
+03-Apr-2026 17:25:15.514 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+03-Apr-2026 17:25:15.573 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [1155] milliseconds
