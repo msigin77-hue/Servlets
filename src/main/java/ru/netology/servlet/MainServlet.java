@@ -12,11 +12,13 @@ import javax.servlet.http.HttpServletResponse;
 public class MainServlet extends HttpServlet {
     private PostController controller;
 
+    public void setController(PostController controller) {
+        this.controller = controller;
+    }
+
     @Override
     public void init() {
-        final var repository = new PostRepository();
-        final var service = new PostService(repository);
-        controller = new PostController(service);
+
     }
 
     @Override
