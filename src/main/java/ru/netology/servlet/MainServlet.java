@@ -3,6 +3,7 @@ package ru.netology.servlet;
 import org.springframework.web.context.WebApplicationContext;
 import org.springframework.web.context.support.WebApplicationContextUtils;
 import ru.netology.controller.PostController;
+import ru.netology.service.PostService;
 import ru.netology.util.HttpConstants;
 
 import org.springframework.beans.factory.annotation.Autowired;
