@@ -1,5 +1,6 @@
 plugins {
     id 'java'
+    id 'war'
 }
 
 group = 'ru.netology'
@@ -10,10 +11,42 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'javax.servlet:javax.servlet-api:4.0.1'
-    implementation 'com.google.code.gson:gson:2.8.6'
+    // Spring Context (необходим для DI)
+    implementation 'org.springframework:spring-context:5.3.31'
+
+    // Spring Web (для WebApplicationInitializer и web-интеграции)
+    implementation 'org.springframework:spring-web:5.3.31'
+
+    // Servlet API (provided, т.к. предоставляется контейнером сервлетов)
+    providedCompile 'javax.servlet:javax.servlet-api:4.0.1'
+
+    // Gson для JSON сериализации/десериализации
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // Логирование (опционально, но рекомендуется)
+    implementation 'org.slf4j:slf4j-simple:2.0.9'
+
+    // Тестовые зависимости
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.1'
+    testImplementation 'org.springframework:spring-test:5.3.31'
+    testImplementation 'org.mockito:mockito-core:5.6.0'
+    testImplementation 'org.mockito:mockito-junit-jupiter:5.6.0'
+
+    // Для embedded сервера при разработке (опционально)
+    testImplementation 'org.eclipse.jetty:jetty-server:11.0.18'
+    testImplementation 'org.eclipse.jetty:jetty-servlet:11.0.18'
 }
 
 test {
     useJUnitPlatform()
+}
+
+// Настройка кодировки
+compileJava {
+    options.encoding = 'UTF-8'
+    options.compilerArgs << '-parameters'
+}
+
+compileTestJava {
+    options.encoding = 'UTF-8'
 }
